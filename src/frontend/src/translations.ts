@@ -18,7 +18,7 @@ export const translations = {
     // Hero
     hero_tagline: "Healing • Guidance • Crystal Energy",
     hero_subtitle:
-      "Whether you are seeking clarity, emotional healing, spiritual growth, or answers to your soul’s journey, we are here to guide you with compassion and positive energy.",
+      "Whether you are seeking clarity, emotional healing, spiritual growth, or answers to your soul's journey, we are here to guide you with compassion and positive energy.",
     hero_worldwide: "🌍 Online sessions available worldwide.",
     hero_book_session: "Book a Session",
 
@@ -38,7 +38,7 @@ export const translations = {
     // Services
     services_heading: "Healing Services",
     services_subtitle:
-      "Personalized healing journeys tailored to your soul’s needs",
+      "Personalized healing journeys tailored to your soul's needs",
     service_tap: "Tap to explore →",
     service_view_details: "View Details",
     service_close: "Close",
@@ -126,6 +126,81 @@ export const translations = {
     // Language toggle
     lang_en: "EN",
     lang_hi: "HI",
+
+    // Testimonials content
+    testimonial_1_quote: "The reading gave me clarity about my life path.",
+    testimonial_1_name: "Sneha R.",
+    testimonial_1_role: "Mumbai",
+    testimonial_2_quote: "The healing session left me feeling calm and light.",
+    testimonial_2_name: "Priya M.",
+    testimonial_2_role: "Pune",
+    testimonial_3_quote:
+      "Pragya's guidance helped me understand my situation more deeply.",
+    testimonial_3_name: "Anjali S.",
+    testimonial_3_role: "Bangalore",
+
+    // About modalities
+    mod_1: "Reiki (Dr. Usui Reiki, Durga Reiki, Karuna Reiki)",
+    mod_2: "Crystal Healing",
+    mod_3: "Sound Healing",
+    mod_4: "Crystal Grid Healing",
+    mod_5: "Cord Cutting Healing",
+    mod_6: "Lama Fera Healing",
+    mod_7: "Akashic Records Readings",
+    mod_8: "Ancestral Readings of the Aura and Akashic Record",
+    mod_9: "Aura Reading / Scanning",
+    mod_10: "Pendulum Dowsing",
+    mod_11: "Tarot Readings",
+
+    // Service descriptions
+    svc_reiki_desc:
+      "Pradnya Chavan – Grand Master Crystal Reiki Healer. I provide holistic healing sessions using Reiki energy, crystals, and sound frequencies.",
+    svc_reiki_sec1_title: "🌺 Services: Reiki + Sound Healing + Crystals",
+    svc_reiki_sec2_title: "What is Reiki?",
+    svc_reiki_sec2_body:
+      "Reiki is an alternative and complementary healing method that channels life-force energy. When energy blocks occur in the body, physical, mental, or emotional imbalances can occur. Reiki helps to release these blockages and balance the body and mind.",
+    svc_reiki_sec3_title: "🌟 Key Benefits — Client Experiences",
+    svc_reiki_sec4_title: "Important Notes",
+
+    svc_akashic_desc:
+      "Master Pradnya Chavan – Akashic Records Reader and Soul Guidance Practitioner. I help you understand your soul's patterns, life challenges, and purpose with grounded spiritual guidance and clarity.",
+    svc_akashic_sec1_title: "🌠 What are the Akashic Records?",
+    svc_akashic_sec2_title: "How I Work",
+    svc_akashic_sec3_title: "🌠 The Akashic Records also cover:",
+    svc_akashic_sec4_title: "🪄 In the Akashic Records, we can:",
+    svc_akashic_sec5_title: "🪄 What you can gain:",
+
+    svc_tarot_desc:
+      "Professional Tarot Card Reading & Life Guidance — Divine Tarot Guidance for Your Life Path 🔮",
+    svc_tarot_sec1_title: "Areas of Guidance",
+    svc_tarot_sec2_title: "Session Details",
+
+    svc_aura_desc:
+      "The aura is a subtle energy field surrounding the body that provides insight into a person's thoughts, feelings, mental state, and health.",
+    svc_aura_sec1_title: "🔮 Meaning of Aura",
+    svc_aura_sec1_body:
+      "Aura means halo, beam of light, or aura. It is considered a symbol of energy between the soul and the body.",
+    svc_aura_sec2_title: "🎨 Aura Colors & Meaning",
+    svc_aura_sec3_title: "🌈 What does Aura Scanning Reveal?",
+    svc_aura_sec4_title: "Session Details",
+
+    svc_lama_desc:
+      "Lama Fera Healing is an ancient energy healing method that originated thousands of years ago in the Himalayas.",
+    svc_lama_sec1_title: "🌿 Benefits of Lama Fera Healing",
+    svc_lama_sec2_title: "Important Note",
+
+    svc_pendulum_desc:
+      "Pendulum Dowsing is a divination and energy balancing method that uses a weighted object suspended from a thread or chain.",
+    svc_pendulum_sec1_title: "✨ How can I help you with a pendulum?",
+    svc_pendulum_sec2_title: "Session Details",
+
+    svc_sound_desc:
+      "Sound healing is a holistic therapy in which sound vibrations are transmitted through the body using specialized instruments to promote healing and deep relaxation.",
+    svc_sound_sec1_title: "🧠 The Relationship Between Body and Frequency",
+    svc_sound_sec2_title: "💎 Crystal Singing Bowls and Vibrational Healing",
+    svc_sound_sec3_title: "🌈 Theory of Vibrational Medicine",
+    svc_sound_sec4_title: "🔔 Special Effects of Singing Crystal Bowls",
+    svc_sound_sec5_title: "🌺 Reiki + Sound Healing + Crystals",
   },
 
   hi: {
@@ -194,7 +269,7 @@ export const translations = {
     featured_label: "क्रिस्टल हीलिंग आभूषण",
     featured_heading: "ऑल-इन-वन क्रिस्टल ब्रेसलेट",
     featured_desc:
-      "हमारा सबसे प्रिय ब्रेसलेट अनेक क्रिस्टल की हीलिंग शक्ति को जोड़ता है — अमेथिस्ट, रोज क्वार्ज्ज, ब्लैक टूरमलिन, सित्रिन और अन्य — आपको समग्र सुरक्षा, प्रेम और समृद्धि देने के लिए।",
+      "हमारा सबसे प्रिय ब्रेसलेट अनेक क्रिस्टल की हीलिंग शक्ति को जोड़ता है — अमेथिस्ट, रोज क्वार्ज्ज, ब्लैक टूरमलिन, सित्रिन और अन्य — आपको समग्र सुरक्षा, प्रेम और समृद्धि देने के लिए।",
     featured_feat1: "सभी 7 चक्रों को एक साथ संतुलित करता है",
     featured_feat2: "ऊर्जात्मक सुरक्षा और आभा शुद्धि प्रदान करता है",
     featured_feat3: "प्रेम, स्पष्टता, समृद्धि और शांति आकर्षित करता है",
@@ -233,7 +308,7 @@ export const translations = {
     // Footer
     footer_tagline: "उपचार • मार्गदर्शन • क्रिस्टल ऊर्जा",
     footer_desc:
-      "अंतर्ज्ञानी मार्गदर्शन और ऊर्जा उपचार के माध्यम से आत्माओं को अपनी आंतरिक ऊर्जा और जीवन उद्देश्य से पुनर्जोड़ने में सहायता करना।",
+      "अंतर्ज्ञानी मार्गदर्शन और ऊर्जा उपचार के माध्यम से आत्माओं को अपनी आंतरिक ऊर्जा और जीवन उद्देश्य से पुनर्जोड़ने में सहायता करना।",
     footer_worldwide: "विश्वव्यापी",
     footer_call: "कॉल / व्हाट्सएप",
     footer_available: "सोम–शनि, सुबह 9बजे से शाम 7बजे आईएसटी",
@@ -241,7 +316,7 @@ export const translations = {
     footer_respond: "हम 24 घंटे के अंदर जवाब देते हैं",
     footer_location: "स्थान",
     footer_address:
-      "E/504, गौरव रेजिडेंसी फेज़ - II CHS Ltd, कनाकिया रोड, मेरी गोल्ड रोड, एलीना टावर के पास, मीरा रोड ईस्ट, मीरा भायंदर, महाराष्ट्र 401107",
+      "E/504, गौरव रेजिडेंसी फेज़ - II CHS Ltd, कनाकिया रोड, मेरी गोल्ड रोड, एलीना टावर के पास, मीरा रोड ईस्ट, मीरा भायंदर, महाराष्ट्र 401107",
     footer_copyright: "© {year}. प्यार से बनाया गया",
 
     // WhatsApp floating
@@ -250,6 +325,81 @@ export const translations = {
     // Language toggle
     lang_en: "EN",
     lang_hi: "HI",
+
+    // Testimonials content
+    testimonial_1_quote: "रीडिंग ने मुझे मेरे जीवन पथ के बारे में स्पष्टता दी।",
+    testimonial_1_name: "स्नेहा आर.",
+    testimonial_1_role: "मुंबई",
+    testimonial_2_quote: "हीलिंग सत्र के बाद मैं शांत और हल्का महसूस कर रही थी।",
+    testimonial_2_name: "प्रिया एम.",
+    testimonial_2_role: "पुणे",
+    testimonial_3_quote:
+      "प्रद्न्या के मार्गदर्शन ने मुझे अपनी स्थिति को और गहराई से समझने में मदद की।",
+    testimonial_3_name: "अंजली एस.",
+    testimonial_3_role: "बेंगलुरु",
+
+    // About modalities
+    mod_1: "रेकी (डॉ. उसुई रेकी, दुर्गा रेकी, करुणा रेकी)",
+    mod_2: "क्रिस्टल हीलिंग",
+    mod_3: "साउंड हीलिंग",
+    mod_4: "क्रिस्टल ग्रिड हीलिंग",
+    mod_5: "कॉर्ड कटिंग हीलिंग",
+    mod_6: "लामा फेरा हीलिंग",
+    mod_7: "आकाशिक रिकॉर्ड रीडिंग",
+    mod_8: "आभा और आकाशिक रिकॉर्ड की पूर्वजों की रीडिंग",
+    mod_9: "आभा रीडिंग / स्कैनिंग",
+    mod_10: "पेंडुलम डाउसिंग",
+    mod_11: "टैरो रीडिंग",
+
+    // Service descriptions
+    svc_reiki_desc:
+      "प्रद्न्या चव्हाण – ग्रैंड मास्टर क्रिस्टल रेकी हीलर। मैं रेकी ऊर्जा, क्रिस्टल और ध्वनि आवृत्तियों का उपयोग करके समग्र उपचार सत्र प्रदान करती हूँ।",
+    svc_reiki_sec1_title: "🌺 सेवाएं: रेकी + साउंड हीलिंग + क्रिस्टल",
+    svc_reiki_sec2_title: "रेकी क्या है?",
+    svc_reiki_sec2_body:
+      "रेकी एक वैकल्पिक और पूरक उपचार पद्धति है जो जीवन-शक्ति ऊर्जा को प्रसारित करती है। जब शरीर में ऊर्जा अवरोध उत्पन्न होते हैं, तो शारीरिक, मानसिक, या भावनात्मक असंतुलन हो सकता है। रेकी इन अवरोधों को दूर करने और शरीर और मन को संतुलित करने में मदद करती है।",
+    svc_reiki_sec3_title: "🌟 मुख्य लाभ — सत्र के अंत में अनुभव",
+    svc_reiki_sec4_title: "महत्वपूर्ण नोट्स",
+
+    svc_akashic_desc:
+      "मास्टर प्रद्न्या चव्हाण – आकाशिक रिकॉर्ड रीडर और आत्मा मार्गदर्शन प्रैक्टिशनर। मैं आपको आपकी आत्मा के पैटर्न, जीवन की चुनौतियों और उद्देश्य को समझने में मदद करती हूँ।",
+    svc_akashic_sec1_title: "🌠 आकाशिक रिकॉर्ड क्या हैं?",
+    svc_akashic_sec2_title: "मैं कैसे काम करती हूँ",
+    svc_akashic_sec3_title: "🌠 आकाशिक रिकॉर्ड इन्हें भी कवर करते हैं:",
+    svc_akashic_sec4_title: "🪄 आकाशिक रिकॉर्ड में हम कर सकते हैं:",
+    svc_akashic_sec5_title: "🪄 आप क्या प्राप्त कर सकते हैं:",
+
+    svc_tarot_desc:
+      "पेशेवर टैरो कार्ड रीडिंग और जीवन मार्गदर्शन — आपके जीवन पथ के लिए दिव्य टैरो मार्गदर्शन 🔮",
+    svc_tarot_sec1_title: "मार्गदर्शन के क्षेत्र",
+    svc_tarot_sec2_title: "सत्र विवरण",
+
+    svc_aura_desc:
+      "आभा शरीर के चारों ओर एक सूक्ष्म ऊर्जा क्षेत्र है जो व्यक्ति के विचारों, भावनाओं, मानसिक स्थिति और स्वास्थ्य के बारे में जानकारी प्रदान करता है।",
+    svc_aura_sec1_title: "🔮 आभा का अर्थ",
+    svc_aura_sec1_body:
+      "आभा का अर्थ है प्रभामंडल, प्रकाश की किरण। यह आत्मा और शरीर के बीच ऊर्जा का प्रतीक माना जाता है।",
+    svc_aura_sec2_title: "🎨 आभा के रंग और अर्थ",
+    svc_aura_sec3_title: "🌈 आभा स्कैनिंग क्या प्रकट करती है?",
+    svc_aura_sec4_title: "सत्र विवरण",
+
+    svc_lama_desc:
+      "लामा फेरा हीलिंग एक प्राचीन ऊर्जा उपचार पद्धति है जो हजारों वर्ष पहले हिमालय में उत्पन्न हुई थी।",
+    svc_lama_sec1_title: "🌿 लामा फेरा हीलिंग के लाभ",
+    svc_lama_sec2_title: "महत्वपूर्ण नोट",
+
+    svc_pendulum_desc:
+      "पेंडुलम डाउसिंग एक दिव्यदर्शन और ऊर्जा संतुलन पद्धति है जो एक धागे या जंजीर से लटके वजनदार वस्तु का उपयोग करती है।",
+    svc_pendulum_sec1_title: "✨ मैं पेंडुलम से आपकी कैसे मदद कर सकती हूँ?",
+    svc_pendulum_sec2_title: "सत्र विवरण",
+
+    svc_sound_desc:
+      "साउंड हीलिंग एक समग्र चिकित्सा है जिसमें विशेष उपकरणों का उपयोग करके शरीर में ध्वनि कंपन प्रसारित किए जाते हैं।",
+    svc_sound_sec1_title: "🧠 शरीर और आवृत्ति का संबंध",
+    svc_sound_sec2_title: "💎 क्रिस्टल सिंगिंग बाउल्स और कंपन उपचार",
+    svc_sound_sec3_title: "🌈 वाइब्रेशनल मेडिसिन का सिद्धांत",
+    svc_sound_sec4_title: "🔔 सिंगिंग क्रिस्टल बाउल्स के विशेष प्रभाव",
+    svc_sound_sec5_title: "🌺 रेकी + साउंड हीलिंग + क्रिस्टल",
   },
 } as const;
 

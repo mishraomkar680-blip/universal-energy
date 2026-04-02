@@ -29,7 +29,7 @@ import { type Lang, translations } from "./translations";
 
 // ─── Data ──────────────────────────────────────────────────────────────────
 
-const FALLBACK_SERVICES = [
+const _FALLBACK_SERVICES = [
   {
     icon: "🤲",
     name: "Reiki (Dr. Usui Reiki, Durga Reiki, Karuna Reiki)",
@@ -352,7 +352,7 @@ const FALLBACK_PRODUCTS = [
   },
 ];
 
-const FALLBACK_TESTIMONIALS = [
+const _FALLBACK_TESTIMONIALS = [
   {
     quote: "The reading gave me clarity about my life path.",
     name: "Sneha R.",
@@ -369,6 +369,507 @@ const FALLBACK_TESTIMONIALS = [
     role: "Bangalore",
   },
 ];
+
+function getServicesData(lang: Lang) {
+  const t = (key: keyof typeof translations.en): string =>
+    translations[lang][key];
+  return [
+    {
+      icon: "🤲",
+      name: t("svc_reiki"),
+      description: t("svc_reiki_desc"),
+      details: [
+        lang === "hi" ? "✔ क्रिस्टल रेकी हीलिंग" : "Crystal Reiki Healing",
+        lang === "hi"
+          ? "✔ साउंड हीलिंग & फ्रीक्वेंसी थेरेपी"
+          : "Sound Healing & Frequency Therapy",
+        lang === "hi"
+          ? "✔ आभा और चक्र और ऊर्जा संतुलन"
+          : "Aura & Chakras and Energy Balancing",
+        lang === "hi"
+          ? "✔ चक्र क्लियरिंग और अलाइनमेंट"
+          : "Chakra Clearing and Alignment",
+        lang === "hi"
+          ? "✔ गहरी शिथिलता और भावनात्मक मुक्ति और मानसिक शांति प्रदान करता है"
+          : "Provides Deep Relaxation and Emotional Release and Mental Peace and Clarity",
+        lang === "hi" ? "✔ ऊर्जा स्तर बढ़ाता है" : "Increases Energy Levels",
+      ],
+      sections: [
+        {
+          title: t("svc_reiki_sec1_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "✔ क्रिस्टल रेकी हीलिंग",
+                  "✔ साउंड हीलिंग & फ्रीक्वेंसी थेरेपी",
+                  "✔ आभा और चक्र और ऊर्जा संतुलन",
+                  "✔ चक्र क्लियरिंग और अलाइनमेंट",
+                  "✔ गहरी शिथिलता और भावनात्मक मुक्ति और मानसिक शांति प्रदान करता है",
+                  "✔ ऊर्जा स्तर बढ़ाता है",
+                ]
+              : [
+                  "✔ Crystal Reiki Healing",
+                  "✔ Sound Healing & Frequency Therapy",
+                  "✔ Aura & Chakras and Energy Balancing",
+                  "✔ Chakra Clearing and Alignment",
+                  "✔ Provides Deep Relaxation and Emotional Release and Mental Peace and Clarity",
+                  "✔ Increases Energy Levels",
+                ],
+        },
+        {
+          title: t("svc_reiki_sec2_title"),
+          body: t("svc_reiki_sec2_body"),
+          items: [],
+        },
+        {
+          title: t("svc_reiki_sec3_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "🌱 1. तेज़ उपचार और ऊर्जा वृद्धि — क्रिस्टल रेकी ऊर्जा को बढ़ाते हैं, स्वास्थ्य लाभ तेज़ करते हैं।",
+                  "🧘 2. गहरी शिथिलता और तनाव राहत — मन को शांत करता है, चिंता कम करता है।",
+                  "🔆 3. चक्र संतुलन और अलाइनमेंट — विशेष क्रिस्टल सातों मुख्य चक्रों को अनब्लॉक करते हैं।",
+                  "💖 4. शारीरिक और भावनात्मक राहत — नींद, सिरदर्द, थकान में सुधार। भावनात्मक स्थिरता बढ़ती है।",
+                  "🔔 5. साउंड हीलिंग — तिब्बती सिंगिंग बाउल्स, घंटियां मन को शांत करती हैं।",
+                ]
+              : [
+                  "🌱 1. Faster Healing and Energy Boost — Crystals amplify Reiki energy, speeding recovery and increasing vitality.",
+                  "🧘 2. Deep Relaxation and Stress Relief — Calms the mind, reduces anxiety, and induces a deep meditative state.",
+                  "🔆 3. Chakra Balancing and Alignment — Special crystals help unblock and balance the seven main chakras.",
+                  "💖 4. Physical and Emotional Relief — Improvements in sleep, headaches, fatigue, and muscle tension. Emotional stability and self-love also increase.",
+                  "🔔 5. Sound Healing — Tibetan singing bowls, bells, and frequency sounds calm the mind and reset energy.",
+                ],
+        },
+        {
+          title: t("svc_reiki_sec4_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "🌀 प्रत्येक सत्र व्यक्ति की जरूरतों के अनुसार अनुकूलित है।",
+                  "🔒 सभी सत्र पूर्णतः गोपनीय हैं।",
+                  "⚠️ यह एक पूरक उपचार पद्धति है और चिकित्सा उपचार का विकल्प नहीं है।",
+                ]
+              : [
+                  "🌀 Each session is customized to the individual's needs, as each person's energy is different.",
+                  "🔒 All sessions are completely confidential.",
+                  "⚠️ This is a complementary healing method and not a substitute for medical treatment. A doctor's consultation is essential for any serious illness.",
+                ],
+        },
+      ],
+      duration: "45–60 min",
+      mode: "Online",
+    },
+    {
+      icon: "🔮",
+      name: t("svc_akashic"),
+      description: t("svc_akashic_desc"),
+      details:
+        lang === "hi"
+          ? [
+              "आकाशिक रिकॉर्ड क्या हैं? – आत्मा की यात्रा, जीवन पैटर्न और अनुभवों की जानकारी वाला ऊर्जात्मक क्षेत्र",
+              "समझने में मदद करता है कि जीवन के कुछ क्षेत्र क्यों अवरुद्ध, दोहरावदार या अटके हुए लगते हैं",
+              "रीडिंग स्पष्टता, जागरूकता और व्यावहारिक मार्गदर्शन पर केंद्रित है",
+              "आत्मा का उद्देश्य",
+              "कार्मिक पैटर्न",
+              "पूर्वजों की भावनात्मक/ऊर्जा रुकावटें",
+              "वर्तमान जीवन में आवर्ती समस्याएं",
+              "आध्यात्मिक मार्गदर्शन",
+              "यह अंतर्ज्ञान, प्रार्थना और ऊर्जा कार्य का संयोजन है",
+              "पैटर्न पहचान",
+              "ऊर्जा अवरोधों को समझना",
+              "प्रार्थना, कॉर्ड कटिंग और क्षमा कार्य",
+              "आपके और आपके बच्चों की वंशावली के लिए उपचार इरादे",
+              "जीवन पैटर्न और चुनौतियों को समझना",
+              "भावनात्मक और ऊर्जात्मक स्पष्टता",
+              "आत्मा के उद्देश्य और दिशा को समझना",
+              "बेहतर निर्णय लेना और मन की शांति",
+              "सभी सत्र पूर्णतः गोपनीय हैं",
+            ]
+          : [
+              "What are the Akashic Records? – An energetic field containing information about the soul's journey, life patterns, and experiences over time",
+              "Helps you understand why certain areas of your life seem blocked, repetitive, or stuck",
+              "Readings focus on clarity, awareness, and practical guidance rather than superstition",
+              "Soul's purpose",
+              "Karmic patterns",
+              "Ancestors' emotional/energy blockages",
+              "Recurring issues in current life",
+              "Spiritual guidance",
+              "It's a combination of intuition, prayer, and energy work",
+              "Pattern recognition",
+              "Understanding energy blockages",
+              "Prayer, cord cutting, and forgiveness work",
+              "Healing intentions for yourself and your children's lineage",
+              "Understanding life patterns and challenges",
+              "Emotional and energetic clarity",
+              "Understanding soul's purpose and direction",
+              "Better decision-making and peace of mind",
+              "All sessions are completely confidential",
+            ],
+      duration: "60 min",
+      mode: "Online",
+    },
+    {
+      icon: "🌟",
+      name: t("svc_tarot"),
+      description: t("svc_tarot_desc"),
+      sections: [
+        {
+          title: t("svc_tarot_sec1_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "✨ प्रेम, विवाह और रिश्तों का मार्गदर्शन",
+                  "✨ करियर, व्यवसाय और वित्तीय अंतर्दृष्टि",
+                  "✨ भावनात्मक और मानसिक स्पष्टता",
+                  "✨ भविष्य का मार्गदर्शन और निर्णय समर्थन",
+                  "✨ हां/नहीं टैरो उत्तर",
+                  "✨ आध्यात्मिक विकास और आत्मा मार्गदर्शन",
+                ]
+              : [
+                  "✨ Love, marriage & relationship guidance",
+                  "✨ Career, business & financial insights",
+                  "✨ Emotional and mental clarity",
+                  "✨ Future guidance and decision support",
+                  "✨ Yes/No tarot answers",
+                  "✨ Spiritual growth & soul guidance",
+                ],
+        },
+        {
+          title: t("svc_tarot_sec2_title"),
+          items:
+            lang === "hi"
+              ? ["🔒 100% गोपनीय सत्र", "📞 ओनलाइन और फ़ोन सत्र उपलब्ध"]
+              : [
+                  "🔒 100% confidential sessions",
+                  "📞 Online & phone sessions available",
+                ],
+        },
+      ],
+      details:
+        lang === "hi"
+          ? [
+              "प्रेम, विवाह और रिश्तों का मार्गदर्शन",
+              "करियर, व्यवसाय और वित्तीय अंतर्दृष्टि",
+              "भविष्य का मार्गदर्शन और निर्णय समर्थन",
+            ]
+          : [
+              "Love, marriage & relationship guidance",
+              "Career, business & financial insights",
+              "Future guidance and decision support",
+            ],
+      duration: "30–45 min",
+      mode: "Online",
+    },
+    {
+      icon: "🌈",
+      name: t("svc_aura"),
+      description: t("svc_aura_desc"),
+      sections: [
+        {
+          title: t("svc_aura_sec1_title"),
+          body: t("svc_aura_sec1_body"),
+          items: [],
+        },
+        {
+          title: t("svc_aura_sec2_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "🔴 लाल – शारीरिक शक्ति, ऊर्जा, साहस और उत्साह",
+                  "🟠 नारंगी – रचनात्मकता, खुशी और आत्मविश्वास",
+                  "🔵 नीला – शांति, स्पष्ट सोच और अच्छा संचार",
+                  "🟢 हरा – उपचार ऊर्जा, संतुलन और करुणा",
+                  "🟡 पीला – खुशी, रचनात्मकता और बुद्धिमत्ता",
+                  "🟣 बैंगनी – आध्यात्मिक जागृति, अंतर्ज्ञान और ज्ञान",
+                ]
+              : [
+                  "🔴 Red – Physical strength, energy, courage, and enthusiasm",
+                  "🟠 Orange – Creativity, happiness, and confidence",
+                  "🔵 Blue – Peace, clear thinking, and good communication",
+                  "🟢 Green – Healing energy, balance, and compassion",
+                  "🟡 Yellow – Happiness, creativity, and intelligence",
+                  "🟣 Purple – Spiritual awakening, intuition, and wisdom",
+                ],
+        },
+        {
+          title: t("svc_aura_sec3_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "🔹 व्यक्ति का मूल कारण – जीवन की समस्याओं के पीछे की सच्ची ऊर्जा",
+                  "🔹 नकारात्मक ऊर्जा / नकारात्मक पैटर्न का प्रभाव",
+                  "🔹 नज़र या बाहरी ऊर्जा प्रभाव",
+                  "🔹 समस्याओं के पीछे आवर्ती ऊर्जा पैटर्न",
+                  "🔹 चक्रों में अवरोध और ऊर्जा असंतुलन की पहचान",
+                  "🔹 कार्मिक कॉर्ड और ऊर्जा अवरोधों की पहचान",
+                  "🔹 सत्र के लिए एक स्पष्ट इरादा निर्धारित किया जाता है",
+                  "🔹 मानसिक, भावनात्मक और आध्यात्मिक स्थिति का विश्लेषण",
+                ]
+              : [
+                  "🔹 A person's Root Cause – The true energy level underlying life's problems",
+                  "🔹 The influence of Negative Energy / Negative Patterns",
+                  "🔹 Eye-sight or external energy influences (Energy Influence)",
+                  "🔹 Recurring energy patterns underlying problems",
+                  "🔹 Identifying blockages and energy imbalances in chakras",
+                  "🔹 Identifying karmic cords and energy blockages",
+                  "🔹 A clear intention is set for the session",
+                  "🔹 Analysis of the mental, emotional, and spiritual state",
+                ],
+        },
+        {
+          title: t("svc_aura_sec4_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "🔒 सभी सत्र पूर्णतः गोपनीय हैं",
+                  "⏱ अवधि: 60 मिनट",
+                  "📞 मोड: कॉल / ज़ूम ओनलाइन",
+                  "💰 ऊर्जा विनिमय: ₹3,500",
+                ]
+              : [
+                  "🔒 All sessions are completely confidential",
+                  "⏱ Duration: 60 minutes",
+                  "📞 Mode: Call / Zoom Online",
+                  "💰 Energy Exchange: ₹3,500",
+                ],
+        },
+      ],
+      details:
+        lang === "hi"
+          ? [
+              "आभा रंगों की व्याख्या",
+              "मूल कारण ऊर्जा विश्लेषण",
+              "चक्र अवरोध पहचान",
+              "कार्मिक कॉर्ड पहचान",
+              "मानसिक, भावनात्मक और आध्यात्मिक स्थिति विश्लेषण",
+            ]
+          : [
+              "Aura Colors interpretation",
+              "Root cause energy analysis",
+              "Chakra blockage identification",
+              "Karmic cord detection",
+              "Mental, emotional & spiritual state analysis",
+            ],
+      duration: "60 min",
+      mode: "Online",
+      price: "₹3,500",
+    },
+    {
+      icon: "🌿",
+      name: t("svc_lama"),
+      description: t("svc_lama_desc"),
+      details:
+        lang === "hi"
+          ? [
+              "1️⃣ नकारात्मक ऊर्जा हटाकर शरीर, आभा और कार्यालय को साफ, चार्ज, सुरक्षित और संतुलित करता है।",
+              "2️⃣ रिश्तों, विवाह, भावनात्मक, वित्तीय और व्यावसायिक बाधाओं को दूर करता है।",
+              "3️⃣ मानसिक तनाव, चिंता और भावनात्मक संकट।",
+              "4️⃣ पुरानी बीमारी से होने वाले दर्द से राहत।",
+              "5️⃣ रिश्तों, विवाह और भावनात्मक संतुलन में सुधार।",
+              "6️⃣ पैतृक और कार्मिक पैटर्न को मुक्त करने में मदद करता है।",
+              "7️⃣ काला जादू, सम्मोहन, जादू-टोना और नकारात्मक आत्मा ऊर्जा को दूर करने में मदद करता है।",
+              "8️⃣ चक्रों को संतुलित करता है और खुशी लाता है।",
+              "9️⃣ सत्र के लिए एक स्पष्ट इरादा निर्धारित किया जाता है।",
+              "🔟 जीवन की आवर्ती समस्याओं के ऊर्जा पैटर्न में सुधार करता है।",
+              "💫 आभा रीडिंग यह निर्धारित करने में मदद करती है कि हमें कितनी लामा फेरा की आवश्यकता है।",
+              "🌀 प्रत्येक सत्र व्यक्ति की जरूरतों के अनुसार अनुकूलित है।",
+              "🔒 सभी सत्र पूर्णतः गोपनीय हैं।",
+              "⚠️ लामा फेरा हीलिंग ऊर्जात्मक और आध्यात्मिक समर्थन का एक रूप है।",
+            ]
+          : [
+              "Clears, charges, protects, and balances the body, aura, and office by removing negative energy",
+              "Removes obstacles and maintains balance in relationships, marriage, emotional, financial, and business",
+              "Relief from mental stress, anxiety, and emotional distress",
+              "Relief from pain caused by chronic illness",
+              "Improves relationships, marriage, and emotional balance",
+              "Helps release ancestral and karmic patterns",
+              "Helps remove black magic, hypnotism, witchcraft, and negative spirit energy",
+              "Balances the chakras and brings happiness",
+              "A clear intention is set for the session",
+              "Improves energy patterns of recurring problems in life",
+              "💫 Aura reading helps us determine how much Lama Fera we need",
+              "🌀 Each session is customized to the individual's needs, as each person's energy is different",
+              "🔒 All sessions are completely confidential",
+              "⚠️ Lama Fera healing is a form of energetic and spiritual support. It is not a substitute for medical treatment, but provides effective support for mental, emotional, and energetic balance.",
+            ],
+      duration: "45–60 min",
+      mode: "Online",
+    },
+    {
+      icon: "🧿",
+      name: t("svc_pendulum"),
+      description: t("svc_pendulum_desc"),
+      details:
+        lang === "hi"
+          ? [
+              "🔹 जीवन के महत्वपूर्ण सवालों के लिए मार्गदर्शन",
+              "🔹 सूचित निर्णय लेने में सहायता और स्पष्टता",
+              "🔹 खोई हुई वस्तुओं या दिशा खोजने में मार्गदर्शन",
+              "🔹 चक्र संतुलन और ऊर्जा अवरोधों की पहचान",
+              "🔹 वास्तु और स्थान ऊर्जा विश्लेषण",
+              "🔹 आपकी ऊर्जा के लिए सही क्रिस्टल, रंग या उपाय का सुझाव",
+              "🔹 व्यक्तिगत और आध्यात्मिक विकास में मार्गदर्शन",
+              "🔹 हां/नहीं पेंडुलम उत्तर और कई और प्रश्न",
+              "🔒 100% गोपनीय सत्र",
+              "📞 ओनलाइन और फ़ोन सत्र उपलब्ध",
+            ]
+          : [
+              "🔹 Guidance for important questions in your life",
+              "🔹 Assistance and clarity in making informed decisions",
+              "🔹 Guidance in finding lost items or direction",
+              "🔹 Chakra balancing and identifying energy blockages",
+              "🔹 Vastu and space energy analysis",
+              "🔹 Suggestion of the right crystal, color, or remedy for your energy",
+              "🔹 Guidance in personal and spiritual growth",
+              "🔹 Yes/No Pendulum dowsing answers and many more questions",
+              "🔒 100% confidential sessions",
+              "📞 Online & phone sessions available",
+            ],
+      duration: "30–45 min",
+      mode: "Online",
+    },
+    {
+      icon: "🔔",
+      name: t("svc_sound"),
+      description: t("svc_sound_desc"),
+      sections: [
+        {
+          title: t("svc_sound_sec1_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "• हमारे शरीर के प्रत्येक अंग, सिस्टम और कोशिका की एक विशिष्ट प्राकृतिक आवृत्ति होती है।",
+                  "• जब सही आवृत्ति की ध्वनि शरीर तक पहुंचती है, तो यह शरीर के साथ अनुनाद करती है।",
+                  "• ध्वनि मस्तिष्क के न्यूरोट्रांसमीटर को प्रभावित करती है: बीटा (तनाव) → अल्फा (आराम) → थीटा (गहरी हीलिंग)",
+                ]
+              : [
+                  "Every organ, system, and cell in our body has a specific natural frequency.",
+                  "When sound of the correct frequency reaches the body, it resonates with the body, creating balance.",
+                  "Sound affects the brain's neurotransmitters and can shift brain waves from Beta (Stress Mode) → Alpha (Relax Mode) → Theta (Deep Healing & Meditation Mode)",
+                ],
+        },
+        {
+          title: t("svc_sound_sec2_title"),
+          body:
+            lang === "hi"
+              ? "जब क्रिस्टल सिंगिंग बाउल बजाया जाता है, तो इसके ध्वनि कंपन को वाइब्रेशनल मेडिसिन माना जाता है।"
+              : "When a crystal singing bowl is played, its sound vibrations are considered vibrational medicine. It treats the body as an energy field and helps promote relaxation and balancing at the cellular level.",
+          items: [],
+        },
+        {
+          title: t("svc_sound_sec3_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "• बीमारी और असंतुलन ऊर्जा चैनलों (मेरिडियन) में अवरोध के कारण होते हैं।",
+                  "• ये चैनल हमारे ऊर्जा केंद्रों (चक्रों) को पोषित करते हैं।",
+                  "• ध्वनि कंपन इन अवरोधों को दूर करने में मदद करते हैं।",
+                ]
+              : [
+                  "Illness and imbalance are believed to be caused by blockages in energy channels (meridians).",
+                  "These channels feed our energy centers (chakras).",
+                  "Sound vibrations help release these blockages and improve energy flow.",
+                ],
+        },
+        {
+          title: t("svc_sound_sec4_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "• क्रिस्टल बाउल्स की अनुनाद आवृत्ति शरीर को आसानी से संरेखित करने में मदद करती है।",
+                  "• यह शरीर और मन को गहरी शांति और संतुलन में लाता है।",
+                  "• कई लोग सत्र के दौरान ध्यान की अवस्था का अनुभव करते हैं।",
+                ]
+              : [
+                  "The resonant frequency of crystal bowls helps to easily align the body.",
+                  "It brings the body and mind into deep peace and balance.",
+                  "Many people experience a meditative state during a session.",
+                ],
+        },
+        {
+          title: t("svc_sound_sec5_title"),
+          items:
+            lang === "hi"
+              ? [
+                  "• चक्रों की सफाई और संरेखण",
+                  "• ऊर्जा संतुलन",
+                  "• गहरी शिथिलता",
+                  "• भावनात्मक मुक्ति और मानसिक शांति",
+                  "👉 रेकी और साउंड हीलिंग मिलकर ऊर्जा को तेज़ी से साफ और संतुलित करते हैं।",
+                  "⚠️ साउंड हीलिंग एक पूरक चिकित्सा है और चिकित्सा उपचार का विकल्प नहीं है।",
+                ]
+              : [
+                  "Clearing and alignment of the chakras",
+                  "Energy balancing",
+                  "Deep relaxation",
+                  "Emotional release and mental peace",
+                  "👉 Together, Reiki and sound healing rapidly cleanse and balance energy.",
+                  "⚠️ Sound healing is a complementary therapy and not a substitute for medical treatment. A doctor's consultation is necessary for any serious health concerns.",
+                ],
+        },
+      ],
+      details:
+        lang === "hi"
+          ? [
+              "ध्वनि कंपन के माध्यम से गहरी शिथिलता",
+              "शरीर और मन का संतुलन",
+              "आवृत्ति और क्रिस्टल बाउल्स के माध्यम से उपचार",
+              "मस्तिष्क तरंग परिवर्तन: बीटा → अल्फा → थीटा",
+              "चक्र सफाई और संरेखण",
+            ]
+          : [
+              "Deep relaxation through sound vibrations",
+              "Balancing body and mind",
+              "Healing through frequency and crystal bowls",
+              "Brain wave shifting: Beta → Alpha → Theta",
+              "Chakra clearing and alignment",
+            ],
+      duration: "45–60 min",
+      mode: "Online",
+    },
+    {
+      icon: "🔱",
+      name: lang === "hi" ? "ऊर्जा उपचार सत्र" : "Energy Healing Session",
+      description:
+        lang === "hi"
+          ? "ऊर्जा उपचार नकारात्मक कंपनों को मुक्त करने और मन, शरीर और आत्मा के बीच सामंजस्य बहाल करने में मदद करता है।"
+          : "Energy healing helps release negative vibrations and restore harmony between the mind, body and spirit.",
+      details:
+        lang === "hi"
+          ? ["भावनात्मक उपचार", "तनाव राहत", "ऊर्जा संतुलन", "आध्यात्मिक संरेखण"]
+          : [
+              "Emotional healing",
+              "Stress relief",
+              "Energy balancing",
+              "Spiritual alignment",
+            ],
+      duration: "45–60 min",
+      mode: "Online",
+    },
+  ];
+}
+
+function getTestimonialsData(lang: Lang) {
+  const t = (key: keyof typeof translations.en): string =>
+    translations[lang][key];
+  return [
+    {
+      quote: t("testimonial_1_quote"),
+      name: t("testimonial_1_name"),
+      role: t("testimonial_1_role"),
+    },
+    {
+      quote: t("testimonial_2_quote"),
+      name: t("testimonial_2_name"),
+      role: t("testimonial_2_role"),
+    },
+    {
+      quote: t("testimonial_3_quote"),
+      name: t("testimonial_3_name"),
+      role: t("testimonial_3_role"),
+    },
+  ];
+}
 
 function getNavLinks(t: (k: keyof typeof translations.en) => string) {
   return [
@@ -476,23 +977,24 @@ const DRIFT_ORBS = [
 
 function getServiceImage(name: string): string {
   const n = name.toLowerCase();
-  if (n.includes("akashic"))
+  // English keywords
+  if (n.includes("akashic") || n.includes("आकाशिक"))
     return "/assets/uploads/whatsapp_image_2026-03-14_at_3.02.02_pm-019d2425-1435-74fd-b693-39b644badb8e-1.jpeg";
-  if (n.includes("tarot"))
+  if (n.includes("tarot") || n.includes("टैरो"))
     return "/assets/generated/intuitive-reading.dim_800x600.jpg";
-  if (n.includes("aura"))
+  if (n.includes("aura") || n.includes("आभा"))
     return "/assets/generated/aura-reading-healing.dim_800x600.jpg";
-  if (n.includes("pendulum"))
+  if (n.includes("pendulum") || n.includes("पेंडुलम"))
     return "/assets/generated/pendulum-dowsing.dim_800x600.jpg";
-  if (n.includes("crystal"))
-    return "/assets/generated/crystal-healing-session.dim_800x600.jpg";
-  if (n.includes("lama fera") || n.includes("lama"))
+  if (n.includes("lama fera") || n.includes("lama") || n.includes("लामा"))
     return "/assets/uploads/whatsapp_image_2026-03-14_at_3.02.01_pm-019d2435-2822-73e5-9ea0-0a2dc62836be-1.jpeg";
-  if (n.includes("sound"))
+  if (n.includes("sound") || n.includes("साउंड"))
     return "/assets/uploads/whatsapp_image_2026-03-14_at_3.02.01_pm_2-019d2865-c278-74e2-8628-c3c365ba1969-1.jpeg";
-  if (n.includes("reiki"))
+  if (n.includes("crystal") || n.includes("क्रिस्टल"))
+    return "/assets/generated/crystal-healing-session.dim_800x600.jpg";
+  if (n.includes("reiki") || n.includes("रेकी"))
     return "/assets/generated/energy-healing.dim_800x600.jpg";
-  if (n.includes("energy"))
+  if (n.includes("energy") || n.includes("ऊर्जा"))
     return "/assets/generated/energy-healing.dim_800x600.jpg";
   return "/assets/uploads/whatsapp_image_2026-03-14_at_3.02.01_pm-019d2435-2822-73e5-9ea0-0a2dc62836be-1.jpeg";
 }
@@ -705,7 +1207,7 @@ export default function App() {
     translations[language][key];
   const navLinks = getNavLinks(t);
   const [selectedService, setSelectedService] = useState<
-    (typeof FALLBACK_SERVICES)[0] | null
+    ReturnType<typeof getServicesData>[0] | null
   >(null);
 
   const heroMouseX = useMotionValue(0);
@@ -739,7 +1241,7 @@ export default function App() {
   const { data: testimonials } = useTestimonials();
   useContactInfo();
 
-  const displayServices = FALLBACK_SERVICES;
+  const displayServices = getServicesData(language);
   const displayProducts =
     products && products.length > 0
       ? products.map((p, i) => ({
@@ -747,14 +1249,11 @@ export default function App() {
           image: FALLBACK_PRODUCTS[i]?.image ?? "",
         }))
       : FALLBACK_PRODUCTS;
+  const langTestimonials = getTestimonialsData(language);
   const displayTestimonials =
     testimonials && testimonials.length > 0
-      ? testimonials.map((t, i) => ({
-          ...t,
-          name: FALLBACK_TESTIMONIALS[i]?.name ?? "Guest",
-          role: FALLBACK_TESTIMONIALS[i]?.role ?? "",
-        }))
-      : FALLBACK_TESTIMONIALS;
+      ? testimonials.map((_, i) => langTestimonials[i] ?? langTestimonials[0])
+      : langTestimonials;
 
   const whatsappNumber = "8779191599";
   const whatsappUrl = `https://wa.me/91${whatsappNumber}`;
@@ -783,19 +1282,6 @@ export default function App() {
         }`}
       >
         <div className="container mx-auto px-6 py-4 flex items-center justify-between">
-          <a
-            href="#hero"
-            className="flex items-center gap-2"
-            data-ocid="nav.link"
-          >
-            <img
-              src="/assets/uploads/logo-019d1f3b-eb47-737e-b8ca-db4f4ede5826.jpg"
-              alt="Universal Energy Logo"
-              style={{ height: "44px", width: "auto" }}
-              className="object-contain rounded-md"
-            />
-          </a>
-
           <nav className="hidden lg:flex items-center gap-7">
             {navLinks.map((link) => (
               <a
@@ -848,16 +1334,40 @@ export default function App() {
             </button>
           </nav>
 
-          <button
-            type="button"
-            className="lg:hidden p-2 rounded-md"
-            style={{ color: "#d4c8f0" }}
-            onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label="Toggle menu"
-            data-ocid="nav.toggle"
-          >
-            {mobileOpen ? <X size={22} /> : <Menu size={22} />}
-          </button>
+          <div className="lg:hidden flex items-center gap-2">
+            {/* Language Toggle - Mobile visible */}
+            <button
+              type="button"
+              data-ocid="nav.toggle"
+              onClick={() => setLanguage((l) => (l === "en" ? "hi" : "en"))}
+              className="flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold transition-all duration-300"
+              style={{
+                background:
+                  language === "hi"
+                    ? "oklch(0.62 0.12 75)"
+                    : "oklch(0.18 0.06 295)",
+                color: language === "hi" ? "#0d0b2b" : "oklch(0.85 0.12 68)",
+                border: "1.5px solid oklch(0.62 0.12 75 / 0.6)",
+                letterSpacing: "0.05em",
+                cursor: "pointer",
+              }}
+              aria-label="Toggle language"
+            >
+              <span style={{ opacity: language === "en" ? 1 : 0.55 }}>EN</span>
+              <span style={{ opacity: 0.5, fontSize: "0.6rem" }}>⇄</span>
+              <span style={{ opacity: language === "hi" ? 1 : 0.55 }}>हिं</span>
+            </button>
+            <button
+              type="button"
+              className="p-2 rounded-md"
+              style={{ color: "#d4c8f0" }}
+              onClick={() => setMobileOpen(!mobileOpen)}
+              aria-label="Toggle menu"
+              data-ocid="nav.toggle"
+            >
+              {mobileOpen ? <X size={22} /> : <Menu size={22} />}
+            </button>
+          </div>
         </div>
 
         <AnimatePresence>
@@ -1219,17 +1729,17 @@ export default function App() {
                 />
 
                 {[
-                  "Reiki (Dr. Usui Reiki, Durga Reiki, Karuna Reiki)",
-                  "Crystal Healing",
-                  "Sound Healing",
-                  "Crystal Grid Healing",
-                  "Cord Cutting Healing",
-                  "Lama Fera Healing",
-                  "Akashic Records Readings",
-                  "Ancestral Readings of the Aura and Akashic Record",
-                  "Aura Reading / Scanning",
-                  "Pendulum Dowsing",
-                  "Tarot Readings",
+                  t("mod_1"),
+                  t("mod_2"),
+                  t("mod_3"),
+                  t("mod_4"),
+                  t("mod_5"),
+                  t("mod_6"),
+                  t("mod_7"),
+                  t("mod_8"),
+                  t("mod_9"),
+                  t("mod_10"),
+                  t("mod_11"),
                 ].map((tool, idx) => {
                   const isLeft = idx % 2 === 0;
                   return (
